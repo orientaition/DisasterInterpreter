@@ -1,0 +1,15 @@
+node_modules/
+.expo/
+dist/
+web-build/
+*.log
+.DS_Store
+android/
+ios/
+
+# Secrets (Firebase / service account keys)
+google-services.json
+GoogleService-Info.plist
+*firebase-adminsdk*.json
+.env
+.env.*
